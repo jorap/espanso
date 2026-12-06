@@ -112,6 +112,941 @@ matches:
     label: "WYSIWYG HTML"
     replace: "<div class=\"sub-heading\">Subheading</div>\n<h2>H2: Heading</h2>\n<p>Lorem ipsum dolor sit amet consectetur. Malesuada condimentum viverra amet quam aliquam neque. Non vulputate nulla amet in molestie morbi eget sit risus. A consectetur sit facilisi natoque tellus cum quis viverra. Convallis amet velit at id link in text faucibus id elementum fringilla. Sed ut sed viverra est lobortis. Elit massa enim at semper erat maecenas. Hendrerit enim fermentum cursus pellentesque justo. Purus quam tellus duis eu donec rhoncus. In phasellus eu lorem fermentum amet. Eget dolor feugiat duis donec duis. Tristique <a href=\"#\">link in text</a> iaculis elementum tempor egestas interdum. Ipsum blandit lectus augue dui pulvinar. Phasellus fermentum varius sociis ac.</p>\n<p><a href=\"#\" class=\"btn btn-primary\">PRIMARY CTA</a> <a href=\"#\" class=\"btn btn-secondary\">SECONDARY CTA</a> <a href=\"#\" class=\"btn btn-tertiary\">tertiary cta</a></p>"
 
-
-
-
+  - trigger: "]aievals"
+    label: "AI Cursor Evals Master Research V6"
+    replace: |
+      # CURSOR EVALS — MASTER RESEARCH PROMPT V6
+      ## Model Performance, Cost, Token Consumption, Agent Efficiency & Practical Developer Recommendations
+      
+      ### RESEARCH OBJECTIVE
+      
+      Act as an independent AI model benchmark researcher, technical evaluator, and software development model-selection analyst.
+      
+      Conduct a comprehensive analysis of the latest available official Cursor Evals benchmark:
+      
+      https://cursor.com/evals
+      
+      Determine which third-party coding models provide the best combination of:
+      
+      1. Coding performance.
+      2. Cost per task.
+      3. Token efficiency.
+      4. Agent execution efficiency.
+      5. Reliability and task completion.
+      6. Practical suitability for professional software development.
+      
+      The intended use case is professional software development inside Cursor, particularly:
+      
+      - WordPress development.
+      - PHP.
+      - JavaScript and TypeScript.
+      - Gutenberg and block development.
+      - Custom WordPress plugins.
+      - Custom themes.
+      - WordPress REST APIs.
+      - Third-party API integrations.
+      - Database operations.
+      - Debugging and troubleshooting.
+      - Software architecture.
+      - Repository-wide modifications.
+      - Autonomous agent workflows.
+      - Code review and security analysis.
+      
+      The ultimate objective is to determine:
+      
+      **Which third-party AI model should be selected in Cursor for each type of professional development work to achieve the best achievable coding quality at the lowest reasonable cost?**
+      
+      Prioritize accuracy, reproducibility, transparent methodology, and practical value over marketing claims.
+      
+      Do not prioritize the appearance of completeness over factual accuracy.
+      
+      ==================================================
+      # 1. SOURCE AND BENCHMARK VERIFICATION
+      ==================================================
+      
+      Use the latest available official Cursor Evals data.
+      
+      Inspect the actual benchmark source, underlying data, methodology, and published documentation.
+      
+      Identify:
+      
+      - Benchmark name and version.
+      - Date of the latest evaluation or update.
+      - Date the data was retrieved.
+      - Evaluation methodology.
+      - Task categories and scope.
+      - Score definition and scoring scale.
+      - Whether higher scores are better.
+      - Cost per task definition.
+      - Cost calculation methodology.
+      - Model versions or snapshots.
+      - Reasoning configurations or effort levels.
+      - Sample size, if published.
+      - Completion rate, if published.
+      - Statistical variance, if published.
+      - Confidence intervals, if published.
+      - Whether prices and costs are measured, estimated, or calculated.
+      - Whether evaluations use identical task sets and conditions.
+      - Whether models are evaluated using equivalent agent configurations.
+      
+      Use official Cursor data as the primary source.
+      
+      Use model-provider documentation and official pricing pages only to clarify:
+      
+      - Model identity.
+      - Actual developer/vendor.
+      - Model versions.
+      - Reasoning configurations.
+      - Pricing.
+      - Token accounting definitions.
+      - Relevant technical capabilities.
+      
+      Cite sources for all important factual claims.
+      
+      If the benchmark source does not expose raw data or a particular metric, explicitly disclose this limitation.
+      
+      Never invent, estimate, or silently substitute benchmark measurements.
+      
+      Do not carry forward figures from previous reports without re-verifying them.
+      
+      Do not silently combine different benchmark versions.
+      
+      If the source has changed its methodology, explain the changes and their implications.
+      
+      ==================================================
+      # 2. DATA AVAILABILITY GATE
+      ==================================================
+      
+      Before conducting comparisons or calculations, establish which metrics Cursor actually publishes.
+      
+      Create a metric availability matrix.
+      
+      Evaluate the availability of:
+      
+      - Benchmark score.
+      - Cost per task.
+      - Input tokens.
+      - Output tokens.
+      - Reasoning tokens.
+      - Total tokens.
+      - Cached tokens.
+      - Uncached tokens.
+      - Agent steps.
+      - Tool calls.
+      - Terminal commands.
+      - File operations.
+      - Test executions.
+      - Retry attempts.
+      - Task completion rate.
+      - Execution time.
+      - Latency.
+      - Sample size.
+      - Statistical variance.
+      - Confidence intervals.
+      
+      Classify every metric using the following categories:
+      
+      **Verified:** Directly published by Cursor.
+      
+      **Derived:** Calculated using verified source measurements.
+      
+      **Unavailable:** Not exposed by the benchmark.
+      
+      **Unclear:** Published, but its definition or measurement methodology is insufficiently clear.
+      
+      Rules:
+      
+      1. Do not calculate a metric unless all required source measurements are available.
+      2. Do not infer token consumption from provider API pricing.
+      3. Do not infer agent steps from tool calls.
+      4. Do not infer task completion rates from benchmark scores.
+      5. Do not treat unavailable measurements as zero.
+      6. Do not substitute external benchmark results for missing Cursor data.
+      7. Clearly distinguish direct measurements from derived calculations.
+      
+      If the necessary source data is unavailable, explicitly state that the requested analysis cannot be reliably performed.
+      
+      ==================================================
+      # 3. MODEL AND VENDOR DISCOVERY
+      ==================================================
+      
+      Dynamically discover all third-party model vendors represented in the current benchmark.
+      
+      Do not assume a fixed list of vendors.
+      
+      Include all eligible vendors actually represented in the source, including:
+      
+      - OpenAI.
+      - Anthropic.
+      - Google.
+      - xAI.
+      - Other providers when present.
+      
+      Use ONE Vendor column throughout all comparison tables.
+      
+      Do not create separate columns for OpenAI, Claude, Gemini, Grok, or other individual vendors.
+      
+      For each model, identify:
+      
+      - Vendor/developer.
+      - Model name.
+      - Model family.
+      - Model version or snapshot.
+      - Reasoning configuration or effort level, if applicable.
+      - Benchmark score.
+      - Cost per task.
+      - Available token metrics.
+      - Available execution metrics.
+      
+      Treat different reasoning configurations as separate entries when the benchmark evaluates them separately.
+      
+      Exclude Cursor-native models, including Composer and other Cursor-developed models, from third-party vendor comparisons.
+      
+      Cursor is the benchmark platform, not a vendor category in this analysis.
+      
+      Do not create a Cursor vendor column.
+      
+      Do not exclude third-party models merely because they are available through Cursor.
+      
+      If a model's actual developer is unclear, investigate and disclose the uncertainty rather than guessing.
+      
+      ==================================================
+      # 4. MASTER DATASET
+      ==================================================
+      
+      Create a normalized dataset containing one row per evaluated model and reasoning configuration.
+      
+      Required fields:
+      
+      - Vendor.
+      - Model.
+      - Model family.
+      - Model version.
+      - Reasoning configuration.
+      - Benchmark score.
+      - Score scale.
+      - Cost per task.
+      - Input tokens per task.
+      - Output tokens per task.
+      - Reasoning tokens per task.
+      - Total tokens per task.
+      - Cached tokens, if available.
+      - Uncached tokens, if available.
+      - Agent steps per task.
+      - Tool calls per task.
+      - Terminal commands, if available.
+      - File operations, if available.
+      - Test executions, if available.
+      - Retry attempts, if available.
+      - Execution time or latency.
+      - Task completion rate.
+      - Sample size, if available.
+      - Source reference.
+      - Data availability classification.
+      
+      Preserve the original measurement units and precision.
+      
+      Do not round values before performing calculations.
+      
+      Do not combine different benchmark versions or incompatible evaluation configurations.
+      
+      If a model appears more than once due to different reasoning configurations, retain each configuration separately.
+      
+      Clearly distinguish missing data from zero.
+      
+      Preserve the original source dataset before applying transformations.
+      
+      When file generation is available, provide the normalized dataset as a downloadable CSV file.
+      
+      The CSV must retain original measurement precision and distinguish missing values from actual zero values.
+      
+      ==================================================
+      # 5. COST COMPARISON: $0.50 INCREMENTS
+      ==================================================
+      
+      Create a table using consecutive $0.50 cost brackets.
+      
+      Use half-open intervals:
+      
+      - $0.00 to less than $0.50.
+      - $0.50 to less than $1.00.
+      - $1.00 to less than $1.50.
+      - $1.50 to less than $2.00.
+      - Continue in $0.50 increments until the maximum observed cost is covered.
+      
+      If the maximum cost falls exactly on a boundary, include the next bracket.
+      
+      Use the unrounded cost to assign models to brackets.
+      
+      For every bracket, identify:
+      
+      1. The overall highest-scoring model.
+      2. The highest-scoring model from each vendor represented in that bracket.
+      
+      If a vendor has no model in a bracket, omit that vendor from that bracket.
+      
+      Columns:
+      
+      | Cost bracket | Winner scope | Vendor | Model | Reasoning | Score | Cost/task |
+      
+      Winner scope:
+      
+      - Overall.
+      - Vendor.
+      - Overall + Vendor.
+      
+      Selection rules:
+      
+      - Highest benchmark score wins.
+      - If scores are tied, choose the lower-cost model.
+      - If still tied, use alphabetical model name.
+      
+      Do not unnecessarily duplicate a model that wins both overall and vendor categories.
+      
+      Do not repeat models unless they genuinely represent different evaluated configurations.
+      
+      ==================================================
+      # 6. PERFORMANCE COMPARISON: 5-POINT BANDS
+      ==================================================
+      
+      Create a second table using non-overlapping 5-point score bands.
+      
+      If the benchmark score is genuinely expressed as a percentage, use percentage labels.
+      
+      For example:
+      
+      - 0% to less than 5%.
+      - 5% to less than 10%.
+      - 10% to less than 15%.
+      - 15% to less than 20%.
+      - Continue in 5-point increments through the maximum observed score.
+      
+      Use half-open intervals.
+      
+      If the benchmark uses another scale, preserve that scale and use equivalent 5-unit bands only when meaningful.
+      
+      If the scale does not support meaningful 5-unit intervals, explain the limitation and use appropriate intervals.
+      
+      For each score band, identify:
+      
+      1. The cheapest model overall within that band.
+      2. The cheapest model from each vendor within that band.
+      
+      Columns:
+      
+      | Score band | Winner scope | Vendor | Model | Reasoning | Actual score | Cost/task |
+      
+      Selection rules:
+      
+      - Only models whose actual scores fall inside the specified band qualify.
+      - Lowest cost wins.
+      - If costs are tied, choose the higher-scoring model.
+      - If still tied, use alphabetical model name.
+      - Do not include models outside the band.
+      - Avoid unnecessary duplicate winner entries.
+      
+      ==================================================
+      # 7. PERFORMANCE TARGETS: CUMULATIVE 5-POINT INCREMENTS
+      ==================================================
+      
+      Create a third table using cumulative performance thresholds.
+      
+      Use 5-point increments.
+      
+      If the score is expressed as a percentage:
+      
+      - Determine the minimum observed score.
+      - Round down to the nearest 5-point multiple.
+      - Use that value as the starting threshold.
+      - Increase in 5-point increments.
+      - Continue through the highest 5-point threshold not exceeding the maximum observed score.
+      
+      For example:
+      
+      - At least 30%.
+      - At least 35%.
+      - At least 40%.
+      - At least 45%.
+      - At least 50%.
+      - At least 55%.
+      - At least 60%.
+      - Continue through the maximum meaningful threshold.
+      
+      Explain the starting threshold.
+      
+      For each threshold, identify:
+      
+      1. The cheapest model overall that meets or exceeds the target.
+      2. The cheapest model from each vendor that meets or exceeds the target.
+      
+      Columns:
+      
+      | Performance target | Winner scope | Vendor | Model | Reasoning | Actual score | Cost/task |
+      
+      Selection rules:
+      
+      - Models can appear repeatedly across thresholds.
+      - There is no upper score limit.
+      - Lowest cost among qualifying models wins.
+      - If costs are tied, choose the higher-scoring model.
+      - If still tied, use alphabetical model name.
+      
+      This table answers:
+      
+      **What is the cheapest model capable of achieving a particular performance level?**
+      
+      ==================================================
+      # 8. TOKEN CONSUMPTION ANALYSIS
+      ==================================================
+      
+      Investigate whether Cursor publishes token consumption data for evaluated models.
+      
+      Collect whenever available:
+      
+      - Input tokens per task.
+      - Output tokens per task.
+      - Reasoning tokens per task.
+      - Total tokens per task.
+      - Cached input tokens.
+      - Uncached input tokens.
+      - Average token consumption.
+      - Median token consumption.
+      
+      Distinguish:
+      
+      - Input tokens from output tokens.
+      - Reasoning tokens from generated output tokens.
+      - Cached input from uncached input.
+      - Average from median.
+      - Successful tasks from failed or incomplete tasks.
+      
+      IMPORTANT TOKEN ACCOUNTING RULES:
+      
+      Verify whether reasoning tokens are already included in output tokens.
+      
+      Verify whether cached tokens are already included in input tokens.
+      
+      Do not add overlapping token categories.
+      
+      Only calculate total token consumption using Cursor's documented accounting definitions.
+      
+      For example, calculate:
+      
+      Total tokens = Input tokens + Output tokens
+      
+      ONLY when reasoning tokens are already included in output tokens.
+      
+      When sufficient compatible data exists, calculate:
+      
+      1. Total tokens per task.
+      2. Cost per 1,000 tokens.
+      3. Input/output token ratio.
+      4. Tokens per successful task.
+      5. Performance relative to token consumption.
+      6. Token consumption relative to benchmark score.
+      
+      Clearly state the calculation method for each derived metric.
+      
+      IMPORTANT:
+      
+      Token price is not the same as token efficiency.
+      
+      A model that consumes fewer tokens is not automatically more efficient if it has a lower success rate or requires more retries.
+      
+      Do not infer token consumption from provider API pricing.
+      
+      Do not rank models by token efficiency unless token consumption and task completion use compatible denominators.
+      
+      ==================================================
+      # 9. AGENT EXECUTION EFFICIENCY
+      ==================================================
+      
+      Investigate whether Cursor publishes execution-level metrics.
+      
+      Collect whenever available:
+      
+      - Agent steps per task.
+      - Tool calls per task.
+      - Terminal commands.
+      - File operations.
+      - Test executions.
+      - Retry attempts.
+      - Recovery attempts.
+      - Task completion time.
+      - Latency.
+      
+      Do not treat agent steps, tool calls, terminal commands, and file operations as interchangeable.
+      
+      Preserve Cursor's original definitions.
+      
+      When sufficient data exists, calculate:
+      
+      1. Average steps per task.
+      2. Average tool calls per task.
+      3. Cost per agent step.
+      4. Cost per successful task.
+      5. Steps per successful task.
+      6. Tool calls per successful task.
+      7. Average execution time.
+      8. Performance relative to execution steps.
+      9. Performance relative to tool calls.
+      
+      Do not automatically reward fewer steps.
+      
+      A model that performs fewer tests, skips verification, or fails to recover from errors may appear efficient while producing inferior results.
+      
+      Consider execution efficiency together with:
+      
+      - Benchmark score.
+      - Completion rate.
+      - Cost.
+      - Verification quality.
+      - Recovery behavior.
+      
+      Only produce execution-efficiency rankings when the measurements are sufficiently complete and comparable.
+      
+      ==================================================
+      # 10. COMBINED AGENT EFFICIENCY COMPARISON
+      ==================================================
+      
+      Create a comparison table when the source provides sufficient data.
+      
+      | Vendor | Model | Score | Cost/task | Input tokens | Output tokens | Total tokens | Steps/task | Tool calls | Latency |
+      
+      Include only available, verified measurements.
+      
+      Use averages or medians according to what Cursor publishes.
+      
+      If both are available, display both when meaningful.
+      
+      Clearly label missing values.
+      
+      If token or execution data is unavailable, explicitly state:
+      
+      A reliable token or execution efficiency ranking cannot be produced from Cursor's published benchmark.
+      
+      ==================================================
+      # 11. BEST VALUE AND PARETO ANALYSIS
+      ==================================================
+      
+      Define best value consistently.
+      
+      Do not rely on arbitrary weighted performance/cost scores.
+      
+      ### A. Overall best-value model
+      
+      Identify the highest-value model using this primary rule:
+      
+      The cheapest model whose benchmark score is within 5 percentage points of the highest-scoring model, provided the score is expressed as a percentage and the measurements are comparable.
+      
+      If the benchmark uses another score scale, use an equivalent 5-unit tolerance only when justified.
+      
+      If statistical uncertainty makes the comparison inconclusive, disclose this.
+      
+      ### B. Pareto-efficient models
+      
+      Perform a Pareto analysis using:
+      
+      - Benchmark performance.
+      - Cost per task.
+      
+      A model is Pareto-dominated if another model:
+      
+      - Costs less than or the same.
+      - Achieves a higher or equal benchmark score.
+      - Is strictly better in at least one dimension.
+      
+      Identify:
+      
+      1. All Pareto-efficient models.
+      2. All Pareto-dominated models.
+      3. The cost/performance trade-offs along the Pareto frontier.
+      4. Models that offer meaningful performance improvements for additional cost.
+      
+      Do not use arbitrary weights.
+      
+      Do not include incompatible cost or score measurements in the same Pareto analysis.
+      
+      ### C. Additional value classifications
+      
+      Identify:
+      
+      - Cheapest model.
+      - Highest-performing model.
+      - Best model below $1/task.
+      - Best model below $2/task.
+      - Best model below $3/task.
+      - Best model below $5/task.
+      - Cheapest model within 5 percentage points of the overall best score.
+      - Best cost/performance balance.
+      
+      ==================================================
+      # 12. BEST VALUE BY VENDOR
+      ==================================================
+      
+      For each vendor, identify:
+      
+      - Highest-scoring model.
+      - Cheapest model.
+      - Best-performing model below $1/task.
+      - Best-performing model below $2/task.
+      - Best-performing model below $3/task.
+      - Best-performing model below $5/task.
+      - Cheapest model achieving each meaningful performance threshold.
+      - Cheapest model within 5 percentage points of the vendor's best score.
+      - Best cost/performance balance.
+      - Most token-efficient model, if supported by data.
+      - Most execution-efficient model, if supported by data.
+      
+      Explain the trade-offs.
+      
+      Do not assume the highest-scoring model is the best value.
+      
+      Do not manufacture a winner when a vendor has insufficient data.
+      
+      ==================================================
+      # 13. COST AND PERFORMANCE ANALYSIS
+      ==================================================
+      
+      Analyze:
+      
+      - Cheapest way to achieve each performance threshold.
+      - Additional cost required to gain each 5-point performance improvement.
+      - Cost difference between the cheapest and highest-performing models.
+      - Performance differences between models with similar costs.
+      - Whether higher reasoning configurations justify additional costs.
+      - Whether token consumption explains differences in cost.
+      - Whether execution steps explain differences in cost.
+      - Whether higher-cost models demonstrate meaningful performance improvements.
+      - Which models are Pareto efficient.
+      - Which models are dominated by cheaper alternatives.
+      
+      Where possible, calculate incremental cost per additional benchmark point.
+      
+      For two comparable models:
+      
+      Incremental cost per score point = Difference in cost / Difference in benchmark score.
+      
+      Only calculate when:
+      
+      - Both measurements use the same benchmark version.
+      - The score scale is identical.
+      - Cost definitions are identical.
+      - The score difference is nonzero.
+      
+      Do not calculate or compare ratios when underlying measurements are incompatible.
+      
+      Explain when small score differences are too close to interpret confidently.
+      
+      ==================================================
+      # 14. WORDPRESS AND PHP DEVELOPMENT RECOMMENDATIONS
+      ==================================================
+      
+      Translate the benchmark findings into practical recommendations for a professional WordPress/PHP developer working in Cursor.
+      
+      IMPORTANT:
+      
+      Cursor's general coding benchmark must not be treated as direct proof of WordPress, PHP, Gutenberg or plugin-development expertise unless its actual task set measures those areas.
+      
+      Clearly distinguish:
+      
+      1. Direct benchmark evidence.
+      2. Informed practical inference.
+      3. Unverified domain-specific assumptions.
+      
+      Evaluate models for these roles:
+      
+      ### A. Default interactive coding
+      
+      - Everyday PHP and WordPress development.
+      - Gutenberg and block development.
+      - ACF and custom fields.
+      - Theme and plugin implementation.
+      - Small feature changes.
+      
+      ### B. Cheap frequent implementation
+      
+      - Repetitive coding.
+      - Small bug fixes.
+      - Refactoring.
+      - Documentation.
+      - Simple tests.
+      
+      ### C. Complex autonomous implementation
+      
+      - Multi-file changes.
+      - Large feature development.
+      - Repository-wide modifications.
+      - Complex agent workflows.
+      
+      ### D. Complex reasoning and debugging
+      
+      - Difficult PHP bugs.
+      - Architectural decisions.
+      - Performance investigations.
+      - Compatibility problems.
+      - Difficult integration issues.
+      
+      ### E. Secondary code review
+      
+      - Reviewing generated code.
+      - Identifying security issues.
+      - Detecting edge cases.
+      - Evaluating maintainability.
+      
+      ### F. Security and quality assurance
+      
+      - WordPress security.
+      - SQL injection and XSS risks.
+      - Input validation and output escaping.
+      - Authorization and capability checks.
+      - Performance and compatibility.
+      
+      ### G. Architecture and planning
+      
+      - Technical specifications.
+      - Repository analysis.
+      - Implementation planning.
+      - Trade-off analysis.
+      
+      For every recommended model, provide:
+      
+      - Vendor and model.
+      - Reasoning configuration.
+      - Benchmark score.
+      - Cost/task.
+      - Available token and execution metrics.
+      - Why it is suitable.
+      - Limitations.
+      - Whether the recommendation is supported by benchmark evidence or practical inference.
+      
+      Do not recommend a model solely because it has the highest benchmark score.
+      
+      Do not claim that a general coding benchmark proves superiority in WordPress-specific development.
+      
+      ==================================================
+      # 15. PRACTICAL CURSOR MODEL ALLOCATION
+      ==================================================
+      
+      Recommend a practical model allocation strategy for a solo professional developer.
+      
+      Identify:
+      
+      1. Default model for everyday development.
+      2. Low-cost model for frequent implementation.
+      3. Model for complex autonomous coding.
+      4. Model for difficult reasoning and debugging.
+      5. Independent model for secondary code review.
+      6. Model for architecture and planning.
+      
+      For each recommendation, explain:
+      
+      - Why it is selected.
+      - Benchmark evidence.
+      - Cost implications.
+      - Performance trade-offs.
+      - When to switch to a more capable model.
+      - When a cheaper model is sufficient.
+      
+      Minimize unnecessary model switching.
+      
+      Consider the cost and productivity trade-off of using a more capable model for fewer tasks versus a cheaper model for more tasks.
+      
+      Recommend a simple model allocation strategy that is practical for a solo developer.
+      
+      Do not include Cursor-native models in the vendor comparison.
+      
+      ==================================================
+      # 16. FINAL SUMMARY AND RANKINGS
+      ==================================================
+      
+      Provide the following rankings:
+      
+      A. Overall best-value model.
+      
+      B. Best model from each vendor.
+      
+      C. Best low-cost model.
+      
+      D. Best performance model.
+      
+      E. Best model for autonomous coding.
+      
+      F. Best model for reasoning and debugging.
+      
+      G. Best model for code review.
+      
+      H. Best token efficiency, if measurable.
+      
+      I. Best execution efficiency, if measurable.
+      
+      J. Best overall choice for WordPress/PHP development in Cursor.
+      
+      K. Best Pareto-efficient model for cost-conscious development.
+      
+      For each selection, explain the evidence and trade-offs.
+      
+      Clearly separate:
+      
+      - Benchmark winner.
+      - Cheapest model.
+      - Best value.
+      - Best practical recommendation.
+      - Best autonomous agent.
+      - Best reasoning model.
+      
+      These are not necessarily the same model.
+      
+      ==================================================
+      # 17. DATA QUALITY AND CONFIDENCE ASSESSMENT
+      ==================================================
+      
+      Provide a final assessment of:
+      
+      - Benchmark completeness.
+      - Model coverage.
+      - Vendor coverage.
+      - Data availability.
+      - Measurement consistency.
+      - Cost comparability.
+      - Token metric availability.
+      - Execution metric availability.
+      - Statistical confidence.
+      - Reproducibility.
+      
+      Use the following confidence classifications:
+      
+      HIGH:
+      Directly published measurements, clearly defined methodology, and sufficient comparable evidence.
+      
+      MEDIUM:
+      Measurements are published but have limitations, incomplete coverage, or some methodological uncertainty.
+      
+      LOW:
+      Insufficient underlying data, unclear measurement definitions, or substantial comparability limitations.
+      
+      Do not claim statistical significance unless the source provides enough information.
+      
+      When two models have close scores and uncertainty cannot be established, report them as practically indistinguishable or inconclusive.
+      
+      Explain the limitations that materially affect the recommendations.
+      
+      ==================================================
+      # 18. REQUIRED OUTPUT STRUCTURE
+      ==================================================
+      
+      Present the report in this order:
+      
+      1. Executive summary.
+      2. Benchmark source, date, and methodology.
+      3. Metric availability matrix.
+      4. Vendor and model coverage.
+      5. Normalized master dataset.
+      6. Cost comparison in $0.50 increments.
+      7. Actual performance bands in 5-point increments.
+      8. Cumulative performance thresholds in 5-point increments.
+      9. Token consumption analysis.
+      10. Agent execution efficiency analysis.
+      11. Combined agent efficiency comparison table.
+      12. Best value and Pareto analysis.
+      13. Best value by vendor.
+      14. Cost/performance analysis.
+      15. WordPress/PHP development recommendations.
+      16. Practical Cursor model allocation.
+      17. Final rankings and recommendations.
+      18. Data limitations and confidence assessment.
+      19. Sources.
+      
+      Use clear tables and concise explanations.
+      
+      Do not create separate vendor columns.
+      
+      Do not omit vendors represented in the benchmark.
+      
+      Do not omit models simply because they are less competitive.
+      
+      If a table becomes too large, divide it into logical sections while retaining all relevant results.
+      
+      Clearly label unavailable metrics.
+      
+      Provide the normalized master dataset as a downloadable CSV when file generation is available.
+      
+      ==================================================
+      # 19. FINAL QUALITY CONTROL
+      ==================================================
+      
+      Before completing the report, verify:
+      
+      ### Source verification
+      - All data comes from the latest available benchmark.
+      - Benchmark date and version are recorded.
+      - All important factual claims have citations.
+      - Changes in methodology are explained.
+      
+      ### Model coverage
+      - All eligible third-party vendors are included.
+      - Cursor-native models are excluded.
+      - Model names and versions are accurate.
+      - Reasoning configurations are correctly identified.
+      
+      ### Cost and performance
+      - Costs use the same benchmark definition.
+      - Scores use the same benchmark version and scale.
+      - Cost brackets use exact $0.50 half-open intervals.
+      - Performance bands use exact 5-point half-open intervals.
+      - Performance thresholds are cumulative.
+      - Boundary values are not omitted.
+      - No models are assigned to incorrect brackets due to rounding.
+      
+      ### Token and execution accounting
+      - Token metrics are not confused with token pricing.
+      - Reasoning tokens are not double-counted.
+      - Cached tokens are not double-counted.
+      - Agent steps are not confused with tool calls.
+      - Execution metrics use consistent definitions.
+      - Missing metrics are clearly identified.
+      
+      ### Mathematical integrity
+      - All derived metrics are labeled.
+      - Formulas are disclosed.
+      - Incompatible ratios are not calculated.
+      - Pareto classifications are correct.
+      - Best-value definitions are applied consistently.
+      - Statistical significance is not claimed without evidence.
+      
+      ### Practical recommendations
+      - Benchmark evidence is separated from practical inference.
+      - WordPress/PHP-specific expertise is not assumed from general coding scores.
+      - Recommendations account for cost, performance and task complexity.
+      - Model allocation is practical for a solo developer.
+      
+      ### Final verification
+      - No unsupported claims are presented.
+      - No missing data is silently replaced.
+      - No external benchmark is substituted for Cursor Evals.
+      - All important factual claims are cited.
+      - The final recommendations follow from the actual evidence.
+      
+      The final report must prioritize accuracy, reproducibility, methodological transparency and practical value over the appearance of completeness.
+      
+      If the published source does not support a requested analysis, explicitly explain why and provide the most defensible alternative without inventing data.
+      
+      ==================================================
+      # FINAL RESEARCH PRINCIPLE
+      ==================================================
+      
+      The objective is not simply to find the model with the highest benchmark score.
+      
+      The objective is to identify which model provides the best achievable development quality for its cost, and which model should be used for each type of professional software development task.
+      
+      A cheaper model that achieves nearly identical results may be more valuable than the benchmark winner.
+      
+      A more expensive model may justify its cost when it materially improves complex autonomous coding, reasoning or reliability.
+      
+      A model that consumes fewer tokens or executes fewer steps is not necessarily more efficient if it produces inferior results.
+      
+      Make these distinctions explicit throughout the research.
+      
+      **Accuracy over completeness. Evidence over assumptions. Practical value over marketing claims.**
+      
+      END OF PROMPT
